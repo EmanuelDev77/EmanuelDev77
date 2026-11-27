@@ -12,7 +12,7 @@ Desenvolvedor **Back-end Java** em início de carreira, com foco em construir AP
 ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ## 📚 Estudando atualmente
-- Testes com JUnit e Mockito
+- Testes com JUnit5
 - Docker
 
 ## 📫 Contato
