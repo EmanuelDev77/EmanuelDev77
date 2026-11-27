@@ -186,18 +186,6 @@ These experiences contributed to my understanding of technology environments, pr
 
 ---
 
-## GitHub Statistics
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=EmanuelDev77&show_icons=true&include_all_commits=true&count_private=true&bg_color=071A2C&title_color=38BDF8&text_color=E2E8F0&icon_color=0EA5E9&border_color=123B5D&rank_icon=github" alt="GitHub Statistics"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EmanuelDev77&layout=compact&bg_color=071A2C&title_color=38BDF8&text_color=E2E8F0&border_color=123B5D" alt="Most Used Languages"/>
-
-</div>
-
----
-
 ## Contribution Activity
 
 <div align="center">
