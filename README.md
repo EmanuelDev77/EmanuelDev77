@@ -1,6 +1,6 @@
 # Olá, eu sou o Emanuel 👋
 
-Desenvolvedor **Back-end Java** em início de carreira e atualmente no 2° Semestre da graduação em Engenharia de Software, com foco em construir APIs REST com **Spring Boot** e **PostgreSQL**. Estou em busca da minha primeira oportunidade na área e aprendendo na prática com projetos.
+Desenvolvedor **Back-end Java** em início de carreira e atualmente cursando Bacharel em Engenharia de Software, com foco em construir APIs REST com **Spring Boot** e **PostgreSQL**. Estou em busca da minha primeira oportunidade na área e aprendendo na prática com projetos.
 
 ## 🛠️ Tecnologias
 
