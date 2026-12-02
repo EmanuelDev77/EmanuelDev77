@@ -86,7 +86,7 @@ Working with relational databases, SQL and data modeling.
 
 <div align="center">
 
-[![Languages](https://skillicons.dev/icons?i=java,javascript,html,css&theme=dark)](https://skillicons.dev)
+<img src="https://skillicons.dev/icons?i=java,javascript,python,html,css&theme=dark" />
 
 </div>
 
